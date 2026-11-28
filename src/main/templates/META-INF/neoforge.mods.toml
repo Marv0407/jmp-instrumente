@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="JMP"
+description='''
+Zusaetzliche Instrumente fuer Immersive Melodies (Jaehrliche Minecraft Phase).
+Samples: VSCO-2 Community Edition (CC0) und eigene Synthese (CC0).
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="immersive_melodies"
+    type="required"
+    versionRange="[0.8.4,0.9)"
+    ordering="AFTER"
+    side="BOTH"

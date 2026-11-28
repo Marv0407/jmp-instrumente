@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "jmp_instrumente:item/icon/pan_flute"
+  }
+}

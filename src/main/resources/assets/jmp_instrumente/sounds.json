@@ -1,0 +1,962 @@
+{
+ "violin.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/violin/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "violin.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/violin/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "violin.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/violin/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "violin.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/violin/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "violin.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/violin/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "violin.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/violin/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "violin.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/violin/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "violin.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/violin/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "cello.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/cello/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "cello.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/cello/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "cello.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/cello/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "cello.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/cello/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "cello.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/cello/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "cello.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/cello/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "cello.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/cello/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "cello.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/cello/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "double_bass.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/double_bass/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "double_bass.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/double_bass/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "double_bass.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/double_bass/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "double_bass.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/double_bass/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "double_bass.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/double_bass/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "double_bass.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/double_bass/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "double_bass.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/double_bass/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "double_bass.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/double_bass/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harp.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harp/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harp.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harp/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harp.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harp/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harp.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harp/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harp.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harp/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harp.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harp/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harp.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harp/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harp.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harp/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "clarinet.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/clarinet/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "clarinet.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/clarinet/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "clarinet.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/clarinet/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "clarinet.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/clarinet/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "clarinet.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/clarinet/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "clarinet.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/clarinet/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "clarinet.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/clarinet/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "clarinet.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/clarinet/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "oboe.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/oboe/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "oboe.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/oboe/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "oboe.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/oboe/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "oboe.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/oboe/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "oboe.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/oboe/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "oboe.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/oboe/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "oboe.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/oboe/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "oboe.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/oboe/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "french_horn.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/french_horn/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "french_horn.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/french_horn/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "french_horn.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/french_horn/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "french_horn.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/french_horn/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "french_horn.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/french_horn/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "french_horn.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/french_horn/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "french_horn.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/french_horn/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "french_horn.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/french_horn/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "trombone.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/trombone/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "trombone.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/trombone/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "trombone.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/trombone/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "trombone.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/trombone/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "trombone.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/trombone/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "trombone.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/trombone/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "trombone.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/trombone/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "trombone.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/trombone/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "tuba.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/tuba/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "tuba.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/tuba/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "tuba.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/tuba/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "tuba.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/tuba/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "tuba.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/tuba/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "tuba.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/tuba/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "tuba.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/tuba/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "tuba.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/tuba/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "electric_guitar.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/electric_guitar/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "electric_guitar.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/electric_guitar/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "electric_guitar.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/electric_guitar/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "electric_guitar.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/electric_guitar/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "electric_guitar.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/electric_guitar/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "electric_guitar.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/electric_guitar/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "electric_guitar.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/electric_guitar/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "electric_guitar.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/electric_guitar/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "banjo.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/banjo/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "banjo.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/banjo/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "banjo.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/banjo/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "banjo.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/banjo/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "banjo.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/banjo/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "banjo.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/banjo/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "banjo.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/banjo/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "banjo.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/banjo/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "keyboard.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/keyboard/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "keyboard.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/keyboard/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "keyboard.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/keyboard/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "keyboard.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/keyboard/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "keyboard.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/keyboard/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "keyboard.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/keyboard/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "keyboard.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/keyboard/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "keyboard.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/keyboard/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "pan_flute.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/pan_flute/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "pan_flute.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/pan_flute/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "pan_flute.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/pan_flute/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "pan_flute.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/pan_flute/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "pan_flute.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/pan_flute/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "pan_flute.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/pan_flute/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "pan_flute.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/pan_flute/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "pan_flute.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/pan_flute/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harmonica.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harmonica/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harmonica.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harmonica/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harmonica.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harmonica/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harmonica.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harmonica/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harmonica.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harmonica/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harmonica.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harmonica/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harmonica.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harmonica/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "harmonica.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/harmonica/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ }
+}

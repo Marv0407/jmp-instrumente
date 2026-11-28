@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "jmp_instrumente:electric_guitar",
+    "jmp_instrumente:banjo",
+    "jmp_instrumente:harp",
+    "jmp_instrumente:violin",
+    "jmp_instrumente:cello",
+    "jmp_instrumente:double_bass",
+    "jmp_instrumente:clarinet",
+    "jmp_instrumente:oboe",
+    "jmp_instrumente:pan_flute",
+    "jmp_instrumente:harmonica",
+    "jmp_instrumente:french_horn",
+    "jmp_instrumente:trombone",
+    "jmp_instrumente:tuba",
+    "jmp_instrumente:keyboard",
+    "jmp_instrumente:organ"
+  ]
+}
