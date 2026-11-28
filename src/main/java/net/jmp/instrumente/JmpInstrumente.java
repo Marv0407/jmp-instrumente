@@ -48,6 +48,7 @@ public final class JmpInstrumente {
         for (Instrument instrument : INSTRUMENTS) {
             Items.register(MOD_ID, instrument.name(), instrument.sustain(), instrument.offset());
         }
+        ModBlocks.register(modBus);
         if (dist.isClient()) {
             JmpInstrumenteClient.init();
         }

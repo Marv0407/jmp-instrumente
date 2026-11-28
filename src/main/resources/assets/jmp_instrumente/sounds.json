@@ -958,5 +958,69 @@
     "attenuation_distance": 32
    }
   ]
+ },
+ "church_organ.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c1",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "church_organ.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c2",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "church_organ.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c3",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "church_organ.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c4",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "church_organ.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c5",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "church_organ.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c6",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "church_organ.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c7",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "church_organ.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c8",
+    "attenuation_distance": 64
+   }
+  ]
  }
 }

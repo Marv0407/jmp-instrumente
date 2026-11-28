@@ -429,11 +429,133 @@ def main():
                                "conditions": {"items": [{"items": "#immersive_melodies:instruments"}]}},
         },
         "requirements": [["has_note_block", "has_instrument"]],
-        "rewards": {"recipes": [f"{NS}:{n}" for n in INSTRUMENTS]},
+        "rewards": {"recipes": [f"{NS}:{n}" for n in INSTRUMENTS] + [f"{NS}:church_organ"]},
     })
+    church_organ(lang_de, lang_en)
     write_json(ASSETS / "lang/de_de.json", lang_de)
     write_json(ASSETS / "lang/en_us.json", lang_en)
     print(f"{len(INSTRUMENTS)} Instrumente geschrieben")
+
+
+# ---------------------------------------------------------------- Kirchenorgel (Block)
+
+def tex_wood():
+    img = Image.new("RGBA", (16, 16))
+    base = [(74, 44, 24), (84, 51, 28), (66, 39, 21), (90, 56, 31)]
+    for x in range(16):
+        col = base[(x // 4 + (x % 4 == 0)) % 4]
+        for y in range(16):
+            r, g, b = col
+            d = ((x * 7 + y * 13) % 5) - 2
+            if x % 4 == 0:
+                r, g, b = r - 18, g - 12, b - 8
+            img.putpixel((x, y), (r + d * 2, g + d * 2, b + d, 255))
+    for x in range(16):  # Goldleiste oben und unten
+        img.putpixel((x, 0), (212, 166, 64, 255))
+        img.putpixel((x, 15), (150, 110, 40, 255))
+    return img
+
+
+def tex_keys():
+    # Oberseite der Tastenablage: Tasten laufen von vorn (v klein) nach hinten (v gross).
+    # Weisse Tasten 2 px breit, schwarze Tasten 1 px auf den Fugen, nur im hinteren Teil.
+    img = Image.new("RGBA", (16, 16))
+    for x in range(16):
+        for y in range(16):
+            c = (244, 238, 222) if x % 2 == 0 else (196, 188, 170)
+            img.putpixel((x, y), c + (255,))
+    black_after = {0, 1, 3, 4, 5}  # nach weisser Taste C, D, F, G, A
+    for k in range(8):
+        if k % 7 in black_after:
+            x = k * 2 + 1
+            for y in list(range(3, 6)) + list(range(10, 16)):
+                img.putpixel((x, y), (22, 20, 22, 255))
+    return img
+
+
+def tex_pipes():
+    # 12 Pfeifen auf x 2..13 (Mitte am hoechsten), darunter eine Goldleiste
+    img2 = tex_wood().copy()
+    hs = [4, 5, 6, 7, 8, 8, 8, 8, 7, 6, 5, 4]
+    for i, h in enumerate(hs):
+        x = 2 + i
+        for y in range(8 - h, 8):
+            shade = 215 if i % 2 == 0 else 185
+            img2.putpixel((x, y), (shade, shade, min(255, shade + 15), 255))
+        img2.putpixel((x, 8 - h), (240, 240, 250, 255))
+        img2.putpixel((x, 8 - h + max(1, (h * 2) // 3)), (35, 35, 42, 255))
+    for x in range(1, 15):
+        img2.putpixel((x, 8), (212, 166, 64, 255))
+    return img2
+
+
+def church_organ(lang_de, lang_en):
+    tex = ASSETS / "textures/block"
+    tex.mkdir(parents=True, exist_ok=True)
+    tex_wood().save(tex / "church_organ_wood.png")
+    tex_keys().save(tex / "church_organ_keys.png")
+    tex_pipes().save(tex / "church_organ_pipes.png")
+    w, k, pp = "#wood", "#keys", "#pipes"
+
+    def faces(default, **over):
+        f = {d: {"texture": default} for d in ("north", "south", "east", "west", "up", "down")}
+        for d, t in over.items():
+            f[d] = {"texture": t}
+        return f
+
+    model = {
+        "parent": "minecraft:block/block",
+        "textures": {"wood": f"{NS}:block/church_organ_wood", "keys": f"{NS}:block/church_organ_keys",
+                     "pipes": f"{NS}:block/church_organ_pipes", "particle": f"{NS}:block/church_organ_wood"},
+        "elements": [
+            {"from": [1, 0, 5], "to": [15, 8, 16], "faces": faces(w)},
+            {"from": [1, 6, 1], "to": [15, 8, 5], "faces": faces(w, up=k)},
+            {"from": [1, 8, 11], "to": [15, 16, 16], "faces": faces(w)},
+            {"from": [2, 8, 9], "to": [14, 16, 11], "faces": faces(w, north=pp)},
+            {"from": [3, 8, 7], "to": [13, 11, 8], "faces": faces(w)},
+        ],
+    }
+    write_json(ASSETS / "models/block/church_organ.json", model)
+    write_json(ASSETS / "models/item/church_organ.json", {"parent": f"{NS}:block/church_organ"})
+    rot = {"north": 0, "east": 90, "south": 180, "west": 270}
+    write_json(ASSETS / "blockstates/church_organ.json", {"variants": {
+        f"facing={d}": ({"model": f"{NS}:block/church_organ", "y": r} if r else {"model": f"{NS}:block/church_organ"})
+        for d, r in rot.items()}})
+    write_json(DATA / f"{NS}/loot_table/blocks/church_organ.json", {
+        "type": "minecraft:block",
+        "pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": f"{NS}:church_organ"}],
+                   "conditions": [{"condition": "minecraft:survives_explosion"}]}]})
+    write_json(DATA / "minecraft/tags/block/mineable/axe.json", {"replace": False, "values": [f"{NS}:church_organ"]})
+    write_json(DATA / f"{NS}/recipe/church_organ.json", {
+        "type": "minecraft:crafting_shaped", "category": "misc",
+        "pattern": ["III", "NON", "PPP"],
+        "key": {"I": {"item": "minecraft:iron_ingot"}, "N": {"item": "minecraft:note_block"},
+                "O": {"item": f"{NS}:organ"}, "P": {"tag": "minecraft:planks"}},
+        "result": {"id": f"{NS}:church_organ", "count": 1}})
+    de = {
+        "block.jmp_instrumente.church_organ": "Kirchenorgel",
+        "block.jmp_instrumente.church_organ.tip1": "Mit einem spielenden Instrument anklicken: Die Orgel übernimmt die Melodie.",
+        "block.jmp_instrumente.church_organ.tip2": "Leere Hand: Pause oder weiter. Schleichen: Stopp.",
+        "message.jmp_instrumente.organ.takeover": "Die Orgel spielt jetzt deine Melodie.",
+        "message.jmp_instrumente.organ.need_playing": "Spiele zuerst eine Melodie auf dem Instrument, dann klicke die Orgel an.",
+        "message.jmp_instrumente.organ.empty": "Klicke die Orgel mit einem spielenden Instrument an.",
+        "message.jmp_instrumente.organ.paused": "Orgel pausiert.",
+        "message.jmp_instrumente.organ.resumed": "Orgel spielt weiter.",
+        "message.jmp_instrumente.organ.stopped": "Orgel gestoppt.",
+    }
+    en = {
+        "block.jmp_instrumente.church_organ": "Church Organ",
+        "block.jmp_instrumente.church_organ.tip1": "Use with a playing instrument: the organ takes over the melody.",
+        "block.jmp_instrumente.church_organ.tip2": "Empty hand: pause or resume. Sneak: stop.",
+        "message.jmp_instrumente.organ.takeover": "The organ now plays your melody.",
+        "message.jmp_instrumente.organ.need_playing": "Play a melody on the instrument first, then use it on the organ.",
+        "message.jmp_instrumente.organ.empty": "Use the organ with a playing instrument.",
+        "message.jmp_instrumente.organ.paused": "Organ paused.",
+        "message.jmp_instrumente.organ.resumed": "Organ resumed.",
+        "message.jmp_instrumente.organ.stopped": "Organ stopped.",
+    }
+    lang_de.update(de)
+    lang_en.update(en)
 
 
 if __name__ == "__main__":

@@ -15,4 +15,5 @@ Code: GPL-3.0-only (siehe LICENSE). Die Mod nutzt die Addon-API von
 
 - Hand-Modelle (`models/item/*_hand.json`) und deren Texturen: abgeleitet aus den Modellen von Immersive Melodies
   (GPL-3.0), umgefärbt und skaliert mit `tools/make_assets.py`.
+- Blocktexturen und Blockmodell der Kirchenorgel: eigene Arbeit in `tools/make_assets.py`, CC0 1.0.
 - Inventar-Icons: eigene Pixel-Grafiken in `tools/make_assets.py`, CC0 1.0.

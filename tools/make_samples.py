@@ -338,6 +338,10 @@ def write_sounds_json(insts):
         for o in range(1, 9):
             data[f"{inst}.c{o}"] = {"sounds": [{"name": f"jmp_instrumente:instruments/{inst}/c{o}",
                                                 "attenuation_distance": 32}]}
+    # Kirchenorgel (Block): gleiche Samples wie die Orgel, aber weiter hoerbar
+    for o in range(1, 9):
+        data[f"church_organ.c{o}"] = {"sounds": [{"name": f"jmp_instrumente:instruments/organ/c{o}",
+                                                  "attenuation_distance": 64}]}
     SOUNDS_JSON.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
 
 

@@ -7,6 +7,12 @@ privaten Server "Jährliche Minecraft Phase". Fügt 15 Instrumente hinzu, die si
 E-Gitarre, Banjo, Harfe, Geige, Cello, Kontrabass, Klarinette, Oboe, Panflöte, Mundharmonika, Waldhorn, Posaune,
 Tuba, Keyboard, Orgel.
 
+Dazu der Block **Kirchenorgel** (ab 1.1.0): Mit einem Instrument anklicken, das gerade spielt, dann übernimmt die
+Orgel Melodie, Spuren und Takt und spielt in Schleife weiter (hörbar bis etwa 64 Blöcke). Leere Hand: Pause oder
+weiter, Schleichen und leere Hand: Stopp. Die Orgel tickt nur auf den Clients; dafür nutzt sie interne Klassen von
+Immersive Melodies (`ClientMelodyManager`, `Melody`, `Note`), ein größeres Update von Immersive Melodies kann sie
+deshalb brechen.
+
 - Voraussetzung: Immersive Melodies 0.8.x (getestet mit 0.8.4+1.21.1), auf Client und Server.
 - Registrierung nur über die offizielle Addon-API (`immersive_melodies.Items.register`), keine Mixins, keine
   tickenden Blöcke. Die Musik spielt wie bei Immersive Melodies nur auf den Clients.
