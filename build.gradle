@@ -23,6 +23,11 @@ neoForge {
     runs {
         client {
             client()
+            // nur fuer devtest/run.sh shots
+            if (project.hasProperty('jmpShots')) {
+                systemProperty 'jmp.shots', 'true'
+                programArguments.addAll '--quickPlaySingleplayer', 'orgeltest', '--width', '1600', '--height', '900'
+            }
         }
         server {
             server()

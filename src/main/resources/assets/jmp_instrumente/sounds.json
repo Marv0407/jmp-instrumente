@@ -959,7 +959,135 @@
    }
   ]
  },
- "church_organ.c1": {
+ "organ_r32.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c1",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ_r32.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c2",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ_r32.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c3",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ_r32.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c4",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ_r32.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c5",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ_r32.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c6",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ_r32.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c7",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ_r32.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c8",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "organ_r48.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "organ_r48.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "organ_r48.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c3",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "organ_r48.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c4",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "organ_r48.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c5",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "organ_r48.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c6",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "organ_r48.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c7",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "organ_r48.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c8",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "organ_r64.c1": {
   "sounds": [
    {
     "name": "jmp_instrumente:instruments/organ/c1",
@@ -967,7 +1095,7 @@
    }
   ]
  },
- "church_organ.c2": {
+ "organ_r64.c2": {
   "sounds": [
    {
     "name": "jmp_instrumente:instruments/organ/c2",
@@ -975,7 +1103,7 @@
    }
   ]
  },
- "church_organ.c3": {
+ "organ_r64.c3": {
   "sounds": [
    {
     "name": "jmp_instrumente:instruments/organ/c3",
@@ -983,7 +1111,7 @@
    }
   ]
  },
- "church_organ.c4": {
+ "organ_r64.c4": {
   "sounds": [
    {
     "name": "jmp_instrumente:instruments/organ/c4",
@@ -991,7 +1119,7 @@
    }
   ]
  },
- "church_organ.c5": {
+ "organ_r64.c5": {
   "sounds": [
    {
     "name": "jmp_instrumente:instruments/organ/c5",
@@ -999,7 +1127,7 @@
    }
   ]
  },
- "church_organ.c6": {
+ "organ_r64.c6": {
   "sounds": [
    {
     "name": "jmp_instrumente:instruments/organ/c6",
@@ -1007,7 +1135,7 @@
    }
   ]
  },
- "church_organ.c7": {
+ "organ_r64.c7": {
   "sounds": [
    {
     "name": "jmp_instrumente:instruments/organ/c7",
@@ -1015,11 +1143,139 @@
    }
   ]
  },
- "church_organ.c8": {
+ "organ_r64.c8": {
   "sounds": [
    {
     "name": "jmp_instrumente:instruments/organ/c8",
     "attenuation_distance": 64
+   }
+  ]
+ },
+ "organ_r96.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c1",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "organ_r96.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c2",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "organ_r96.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c3",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "organ_r96.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c4",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "organ_r96.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c5",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "organ_r96.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c6",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "organ_r96.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c7",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "organ_r96.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c8",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "organ_r128.c1": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c1",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "organ_r128.c2": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c2",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "organ_r128.c3": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c3",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "organ_r128.c4": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c4",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "organ_r128.c5": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c5",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "organ_r128.c6": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c6",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "organ_r128.c7": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c7",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "organ_r128.c8": {
+  "sounds": [
+   {
+    "name": "jmp_instrumente:instruments/organ/c8",
+    "attenuation_distance": 128
    }
   ]
  }

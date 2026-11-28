@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "jmp_instrumente:church_organ"
+    "jmp_instrumente:organ_pipes",
+    "jmp_instrumente:organ_console"
   ]
 }
